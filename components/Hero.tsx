@@ -25,12 +25,13 @@ const slides: Slide[] = [
   },
   {
     id: 2,
-    title: 'Escola de Programação Web',
-    highlight: 'Resultado em 14/08',
+    title: 'Techschool 2027.',
+    highlight: 'Inscrições em breve!',
     description:
-      'As inscrições foram encerradas. O resultado das selecionadas será divulgado em 14/08. Curso online, gratuito e para meninas e mulheres de todo o Brasil.',
+      'Inscrições até 20/12 — resultado da 1ª chamada em 17/01. Equipe de até 5 integrantes e 1 professor(a) orientador. Para mais informações, entre em contato.',
     cta: 'Saiba Mais',
-    link: '/escola-web',
+    link: 'https://grace.icmc.usp.br/techschool2027/index.html',
+    external: true,
   },
   {
     id: 3,
