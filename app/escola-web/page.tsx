@@ -16,8 +16,7 @@ import {
 } from 'react-icons/fa';
 import HeroAcoes from '../../components/HeroAcoes';
 
-const INSCRICAO_URL =
-  'https://docs.google.com/forms/d/e/1FAIpQLSfonhqAc7B0_Jt30kqwYRGHFl9xUQY2h1XBMrEy_GEuNvMouQ/viewform';
+const INSCRICAO_URL = '';
 
 const modules = [
   {
