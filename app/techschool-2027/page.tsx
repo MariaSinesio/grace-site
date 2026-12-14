@@ -4,16 +4,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import {
-  FaArrowRight,
-  FaBullseye,
-  FaCalendarAlt,
-  FaChalkboardTeacher,
-  FaCode,
-  FaLightbulb,
-  FaLaptopCode,
-  FaUsers,
+  FaArrowRight, FaBullseye, FaCalendarAlt, FaChalkboardTeacher, FaCode, FaLightbulb, FaLaptopCode, FaUsers,
 } from 'react-icons/fa';
 import type { IconType } from 'react-icons';
+import { publicAsset } from '../../utils/publicAsset';
+
 
 const highlights: { icon: IconType; title: string; description: string }[] = [
   {
@@ -116,7 +111,7 @@ export default function TechSchool2027Page() {
           >
             <div className="relative aspect-square overflow-hidden rounded-full bg-[#FFFFFF] p-8 shadow-2xl md:p-10">
               <Image
-                src="/assets/img/techschool/logo.png"
+                src={publicAsset('/assets/img/techschool/logo.png')}
                 alt="Logo da TechSchool"
                 fill
                 priority
@@ -297,7 +292,7 @@ export default function TechSchool2027Page() {
                 className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-md"
               >
                 <Image
-                  src={`/assets/img/midia/img${photo}.png`}
+                  src={publicAsset(`/assets/img/midia/img${photo}.png`)}
                   alt={`Registro de uma edição anterior da TechSchool ${index + 1}`}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
