@@ -8,6 +8,7 @@ import {
 } from 'react-icons/fa';
 import type { IconType } from 'react-icons';
 import { publicAsset } from '../../utils/publicAsset';
+// fontes usadas - Montserrat e Science Gothic
 
 
 const highlights: { icon: IconType; title: string; description: string }[] = [
@@ -84,18 +85,18 @@ const photos = [1, 2, 3, 4, 5, 6];
 export default function TechSchool2027Page() {
   return (
     <>
-      <section className="overflow-hidden bg-[#0C221E] pt-32 pb-16 text-white">
+      <section className="overflow-hidden bg-[#0C221E] pt-32 pb-16 text-white font-montserrat">
         <div className="container mx-auto grid items-center gap-10 px-4 md:grid-cols-2 md:gap-14">
           <motion.div
             initial={{ opacity: 0, x: -24 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-[#F69195]">
+            <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-[#F098c1]">
               GRACE-ICMC-USP
             </p>
             <h1 className="mb-5 text-4xl font-bold leading-tight text-white md:text-6xl">
-              TechSchool <span className="text-[#F69195]">2027</span>
+              TechSchool <span className="text-[#F098c1]">2027</span>
             </h1>
             <p className="max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
               Uma escola de verão gratuita para meninas de 8 a 18 anos descobrirem a tecnologia criando soluções para
@@ -109,21 +110,21 @@ export default function TechSchool2027Page() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="mx-auto w-full max-w-sm"
           >
-            <div className="relative aspect-square overflow-hidden rounded-full bg-[#FFFFFF] p-8 shadow-2xl md:p-10">
+            <div className="relative aspect-square overflow-hidden rounded-full bg-[#FFFFFF] shadow-2xl md:p-8">
               <Image
                 src={publicAsset('/assets/img/techschool/logo.png')}
                 alt="Logo da TechSchool"
                 fill
                 priority
                 sizes="(max-width: 768px) 80vw, 360px"
-                className="object-contain p-8"
+                className="object-contain"
               />
             </div>
           </motion.div>
         </div>
       </section>
 
-      <section className="bg-[#F69195] py-7 text-[#0A0A0A]">
+      <section className="bg-[#F098c1] py-7 text-[#0A0A0A] font-montserrat">
         <div className="container mx-auto flex flex-col items-center justify-between gap-5 px-4 text-center md:flex-row md:text-left">
           <div>
             <p className="text-sm font-semibold uppercase tracking-wide text-[#0C221E]">
@@ -142,7 +143,7 @@ export default function TechSchool2027Page() {
         </div>
       </section>
 
-      <section className="section bg-white">
+      <section className="section bg-white font-montserrat">
         <div className="container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -173,7 +174,7 @@ export default function TechSchool2027Page() {
                 viewport={{ once: true }}
                 className="card text-center"
               >
-                <Icon className="mx-auto mb-4 text-4xl text-[#0C221E]" aria-hidden="true" />
+                <Icon className="mx-auto mb-4 text-4xl text-[#F098c1]" aria-hidden="true" />
                 <h3 className="mb-2 text-xl font-bold text-gray-900">{title}</h3>
                 <p className="text-gray-600">{description}</p>
               </motion.article>
@@ -182,7 +183,7 @@ export default function TechSchool2027Page() {
         </div>
       </section>
 
-      <section id="programa" className="section bg-gray-50">
+      <section id="programa" className="section bg-gray-50 font-montserrat">
         <div className="container mx-auto px-4">
           <div className="section-title">
             <h2>A JORNADA</h2>
@@ -196,9 +197,9 @@ export default function TechSchool2027Page() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.45, delay: index * 0.08 }}
                 viewport={{ once: true }}
-                className="flex gap-5 rounded-2xl border border-[#F69195]/50 bg-white p-6 shadow-sm"
+                className="flex gap-5 rounded-2xl border border-[#F098c1]/50 bg-white p-6 shadow-sm"
               >
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#0C221E] text-xl text-[#F69195]">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#0C221E] text-xl text-[#F098c1]">
                   <Icon aria-hidden="true" />
                 </span>
                 <div>
@@ -214,7 +215,7 @@ export default function TechSchool2027Page() {
         </div>
       </section>
 
-      <section className="section bg-white">
+      <section className="section bg-white font-montserrat">
         <div className="container mx-auto px-4">
           <div className="section-title">
             <h2>QUEM JÁ PARTICIPOU</h2>
@@ -232,7 +233,7 @@ export default function TechSchool2027Page() {
                 “Participar desse projeto foi algo que me marcou muito, principalmente pelos ensinamentos e pelo
                 estímulo ao trabalho em equipe entre as garotas.”
               </p>
-              <footer className="mt-5 font-semibold text-[#F69195]">Gabriela Locateli · Ex-aluna</footer>
+              <footer className="mt-5 font-semibold text-[#F098c1]">Gabriela Locateli · Ex-aluna</footer>
             </motion.blockquote>
             <motion.blockquote
               initial={{ opacity: 0, y: 20 }}
@@ -245,13 +246,13 @@ export default function TechSchool2027Page() {
                 “Tenho certeza de que a participação na escola de verão vai mudar a vida de muitas meninas,
                 especialmente a minha.”
               </p>
-              <footer className="mt-5 font-semibold text-[#F69195]">Adrielly Inocêncio · Ex-aluna</footer>
+              <footer className="mt-5 font-semibold text-[#F098c1]">Adrielly Inocêncio · Ex-aluna</footer>
             </motion.blockquote>
           </div>
         </div>
       </section>
 
-      <section id="faq" className="section bg-gray-50">
+      <section id="faq" className="section bg-gray-50 font-montserrat">
         <div className="container mx-auto px-4">
           <div className="section-title">
             <h2>DÚVIDAS FREQUENTES</h2>
@@ -275,7 +276,7 @@ export default function TechSchool2027Page() {
         </div>
       </section>
 
-      <section className="section bg-white">
+      <section className="section bg-white font-montserrat">
         <div className="container mx-auto px-4">
           <div className="section-title">
             <h2>EDIÇÕES ANTERIORES</h2>
@@ -304,7 +305,7 @@ export default function TechSchool2027Page() {
         </div>
       </section>
 
-      <section className="bg-[#0C221E] py-16 text-center text-white">
+      <section className="bg-[#0C221E] py-16 text-center text-white font-montserrat">
         <div className="container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -313,7 +314,7 @@ export default function TechSchool2027Page() {
             viewport={{ once: true }}
             className="mx-auto max-w-3xl"
           >
-            <FaCalendarAlt className="mx-auto mb-4 text-4xl text-[#F69195]" aria-hidden="true" />
+            <FaCalendarAlt className="mx-auto mb-4 text-4xl text-[#F098c1]" aria-hidden="true" />
             <h2 className="mb-4 text-3xl font-bold md:text-4xl">Quer acompanhar a edição 2027?</h2>
             <p className="mb-8 text-lg text-white/85">
               Acompanhe os canais oficiais do GRACE para saber quando serão divulgadas as inscrições e novidades da
@@ -323,7 +324,7 @@ export default function TechSchool2027Page() {
               href="https://www.instagram.com/grace.icmc.usp/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#F69195] px-7 py-3 font-semibold text-[#0A0A0A] transition hover:bg-white"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#F098c1] px-7 py-3 font-semibold text-[#0A0A0A] transition hover:bg-white"
             >
               Siga o GRACE <FaArrowRight aria-hidden="true" />
             </Link>

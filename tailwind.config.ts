@@ -14,6 +14,7 @@ const config: Config = {
       },
       fontFamily: {
         sans: ['Poppins', 'system-ui', '-apple-system', 'sans-serif'],
+        montserrat: ['var(--font-montserrat-loaded)', 'system-ui', '-apple-system', 'sans-serif'],
       },
     },
   },

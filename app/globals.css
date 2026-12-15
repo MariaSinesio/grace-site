@@ -2,6 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+/*techschool*/
+:root {
+  --font-montserrat: 'Montserrat', sans-serif;
+}
+
+
 /* Smooth scroll behavior */
 html {
   scroll-behavior: smooth;
@@ -22,6 +28,8 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+
 
 /* Navigation Links */
 .nav-link {
