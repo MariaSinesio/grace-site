@@ -215,7 +215,68 @@ export default function TechSchool2027Page() {
         </div>
       </section>
 
-      <section className="section bg-white font-montserrat">
+
+
+      <section id="patrocinio" className="section bg-white font-montserrat">
+        <div className="container mx-auto px-4">
+          <div className="section-title">
+            <h2>Hall da fama</h2>
+            <p>Quem apoia nosso projeto</p>
+            <div className="mx-auto grid grid-cols-1 md:grid-cols-2 max-w-5xl gap-6 mt-8">
+                        <motion.div
+                          initial={{ opacity: 0, y: 30 }}
+                          whileInView={{ opacity: 1, y: 0 }}
+                          transition={{ duration: 0.5, delay: 0.1 }}
+                          viewport={{ once: true }}
+                          className="bg-[#FFFFFF] rounded-2xl shadow-lg p-8 border border-[#F098c1]/50 transition-all text-center group"
+                        >
+                          <div className="flex justify-center mb-4">
+                            <Image
+                              src={publicAsset('/assets/parcerias/nic-br.webp')}
+                              alt="Logo Meninas Digitais"
+                              width={120}
+                              height={120}
+                              className="object-contain rounded-full"
+                            />
+                          </div>
+                          <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-[#0C221E] transition-colors">
+                            <a href="https://nic.br/" target="_blank" rel="noopener noreferrer">
+                              Nic.br
+                            </a>
+                          </h3>
+                        </motion.div>
+
+                        <motion.div
+                          initial={{ opacity: 0, y: 30 }}
+                          whileInView={{ opacity: 1, y: 0 }}
+                          transition={{ duration: 0.5, delay: 0.1 }}
+                          viewport={{ once: true }}
+                          className="bg-[#FFFFFF] rounded-2xl shadow-lg p-8 border border-[#F098c1]/50 p-8 transition-all text-center group"
+                        >
+                          <div className="flex justify-center mb-4">
+                            <Image
+                              src={publicAsset('/assets/parcerias/logicalis.webp')}
+                              alt="Logo Meninas Digitais"
+                              width={120}
+                              height={120}
+                              className="object-contain rounded-full"
+                            />
+                          </div>
+                          <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-[#0C221E] transition-colors">
+                            <a href="https://www.la.logicalis.com/pt-br" target="_blank" rel="noopener noreferrer">
+                              Logicalis
+                            </a>
+                          </h3>
+                        </motion.div>
+
+                      </div>
+          </div>
+          </div>
+
+
+      </section>
+
+      <section className="section bg-gray-50 font-montserrat">
         <div className="container mx-auto px-4">
           <div className="section-title">
             <h2>QUEM JÁ PARTICIPOU</h2>
@@ -252,7 +313,7 @@ export default function TechSchool2027Page() {
         </div>
       </section>
 
-      <section id="faq" className="section bg-gray-50 font-montserrat">
+      <section id="faq" className="section bg-white font-montserrat">
         <div className="container mx-auto px-4">
           <div className="section-title">
             <h2>DÚVIDAS FREQUENTES</h2>
@@ -276,7 +337,7 @@ export default function TechSchool2027Page() {
         </div>
       </section>
 
-      <section className="section bg-white font-montserrat">
+      <section className="section bg-gray-50 font-montserrat">
         <div className="container mx-auto px-4">
           <div className="section-title">
             <h2>EDIÇÕES ANTERIORES</h2>
